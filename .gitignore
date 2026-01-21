@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# MATLAB
+*.asv
+*.m~
+*.autosave
+*.slxc
+
+# Output files
+*.dat
+
+# Temporary files
+*.tmp
+*.bak
